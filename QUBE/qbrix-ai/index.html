@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="QBRIX AI — Your Intelligent AI Assistant for Chat, Coding, Writing, and Research. Experience the future of AI-powered productivity." />
+  <title>QBRIX AI — Intelligent AI Assistant</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Highlight.js for potential syntax preview -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css" />
+</head>
+
+<body>
+
+  <!-- Animated Background -->
+  <div class="bg-animated" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Glow Top Line -->
+  <div class="glow-topline"></div>
+
+  <!-- ─── NAVBAR ──────────────────────────────────────────────────── -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="logo" aria-label="QBRIX AI Home">
+      <div class="logo-icon" aria-hidden="true">⚡</div>
+      <span class="logo-text">QBRIX AI</span>
+    </a>
+
+    <ul class="nav-links" role="list">
+      <li><a href="#features" class="nav-link">Features</a></li>
+      <li><a href="#stats" class="nav-link">Stats</a></li>
+      <li><a href="#cta" class="nav-link">Get Started</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="btn btn-outline" onclick="openModal('login')" id="loginBtn">Sign In</button>
+      <a href="chat.html" class="btn btn-primary" id="startFreeBtn">Start Free</a>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ───────────────────────────────────────────────────── -->
+  <main>
+    <section class="hero" id="hero" aria-label="Hero section">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot" aria-hidden="true"></span>
+          Now Powered by Advanced AI
+        </div>
+
+        <h1 class="hero-title">QBRIX AI</h1>
+        <span class="hero-subtitle-tag">Next-Generation Intelligence</span>
+
+        <p class="hero-sub">
+          Your Intelligent AI Assistant for Chat, Coding, Writing, and Research.
+          Experience the future of AI-powered productivity.
+        </p>
+
+        <div class="hero-actions">
+          <a href="chat.html" class="btn btn-primary" id="startChatBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
+            Start Chat
+          </a>
+          <a href="#features" class="btn btn-outline" id="learnMoreBtn">
+            Learn More
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <path d="M7 17l9.2-9.2M17 17V7H7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="hero-scroll" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 5v14M5 12l7 7 7-7" />
+        </svg>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- ─── FEATURES ─────────────────────────────────────────────── -->
+    <section id="features" aria-label="Features section">
+      <div class="section">
+        <div class="section-header">
+          <div class="section-tag">Capabilities</div>
+          <h2 class="section-title">Everything You Need, Powered by AI</h2>
+          <p class="section-desc">
+            QBRIX AI brings together powerful capabilities to supercharge your workflow
+            and unlock new levels of creativity and productivity.
+          </p>
+        </div>
+
+        <div class="features-grid" role="list">
+
+          <!-- Card 1 -->
+          <article class="feature-card" role="listitem">
+            <div class="card-icon" aria-hidden="true">
+              <div class="card-icon-inner">💬</div>
+            </div>
+            <h3 class="card-title">AI Chat</h3>
+            <p class="card-desc">
+              Engage in natural, intelligent conversations. Ask anything, brainstorm ideas,
+              seek advice, or simply explore topics you're curious about.
+            </p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="feature-card" role="listitem">
+            <div class="card-icon" aria-hidden="true">
+              <div class="card-icon-inner">⌨️</div>
+            </div>
+            <h3 class="card-title">Code Generation</h3>
+            <p class="card-desc">
+              Generate clean, production-ready code in any language. Debug problems,
+              explain algorithms, and accelerate your development workflow.
+            </p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="feature-card" role="listitem">
+            <div class="card-icon" aria-hidden="true">
+              <div class="card-icon-inner">✍️</div>
+            </div>
+            <h3 class="card-title">Content Writing</h3>
+            <p class="card-desc">
+              Create compelling content — blogs, marketing copy, emails, social media posts,
+              and more — with AI that understands your voice and style.
+            </p>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="feature-card" role="listitem">
+            <div class="card-icon" aria-hidden="true">
+              <div class="card-icon-inner">🔬</div>
+            </div>
+            <h3 class="card-title">Research Assistant</h3>
+            <p class="card-desc">
+              Summarize complex topics, analyze information, compare sources, and produce
+              well-structured research outputs faster than ever before.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── STATS ─────────────────────────────────────────────────── -->
+    <section id="stats" aria-label="Stats section">
+      <div class="stats-section">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-number" data-target="50">0K+</div>
+            <div class="stat-label">Active Users</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="2">0M+</div>
+            <div class="stat-label">Chats Generated</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">99.9%</div>
+            <div class="stat-label">Uptime SLA</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">&lt;1s</div>
+            <div class="stat-label">Avg. Response Time</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── CTA ───────────────────────────────────────────────────── -->
+    <section id="cta" aria-label="Call to action">
+      <div class="cta-section">
+        <div class="cta-card">
+          <h2 class="cta-title">Ready to Experience <br />the Future of AI?</h2>
+          <p class="cta-desc">
+            Join thousands of users who rely on QBRIX AI every day.<br />
+            No credit card required. Start free, upgrade anytime.
+          </p>
+          <div class="hero-actions">
+            <a href="chat.html" class="btn btn-primary" id="ctaStartBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+              </svg>
+              Start Chat Free
+            </a>
+            <button class="btn btn-outline" onclick="openModal('signup')" id="signupBtn">Create Account</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ─── FOOTER ────────────────────────────────────────────────── -->
+  <footer class="footer" role="contentinfo">
+    <p class="footer-copy">© 2025 QBRIX AI. All rights reserved.</p>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="#" class="footer-link">Privacy</a>
+      <a href="#" class="footer-link">Terms</a>
+      <a href="#" class="footer-link">Contact</a>
+      <a href="#" class="footer-link">API Docs</a>
+    </nav>
+  </footer>
+
+  <!-- ─── AUTH MODAL ─────────────────────────────────────────────── -->
+  <div class="modal-overlay" id="authModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal" id="modalBox">
+      <div class="modal-logo">
+        <div class="logo-icon"
+          style="margin: 0 auto 12px; width:52px; height:52px; border-radius:14px; font-size:1.4rem; display:flex; align-items:center; justify-content:center; background: linear-gradient(135deg, #3B82F6, #22D3EE); box-shadow: 0 0 20px rgba(59,130,246,0.5);"
+          aria-hidden="true">⚡</div>
+      </div>
+
+      <h2 class="modal-title" id="modalTitle">Welcome to QBRIX AI</h2>
+      <p class="modal-sub" id="modalSub">Sign in to continue your AI journey</p>
+
+      <!-- Tabs -->
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" id="tabLogin" role="tab" aria-selected="true" onclick="switchTab('login')">Sign
+          In</button>
+        <button class="tab-btn" id="tabSignup" role="tab" aria-selected="false" onclick="switchTab('signup')">Sign
+          Up</button>
+      </div>
+
+      <!-- Login Form -->
+      <form id="loginForm" autocomplete="on" onsubmit="handleAuth(event, 'login')">
+        <div class="form-group">
+          <label class="form-label" for="loginEmail">Email Address</label>
+          <input class="form-input" id="loginEmail" type="email" placeholder="you@example.com" autocomplete="email"
+            required />
+          <span class="form-error" id="loginEmailErr"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="loginPassword">Password</label>
+          <input class="form-input" id="loginPassword" type="password" placeholder="Your password"
+            autocomplete="current-password" required />
+          <span class="form-error" id="loginPassErr"></span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" id="loginSubmit">Sign In</button>
+      </form>
+
+      <!-- Signup Form -->
+      <form id="signupForm" style="display:none" autocomplete="on" onsubmit="handleAuth(event, 'signup')">
+        <div class="form-group">
+          <label class="form-label" for="signupName">Full Name</label>
+          <input class="form-input" id="signupName" type="text" placeholder="Your full name" autocomplete="name"
+            required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="signupEmail">Email Address</label>
+          <input class="form-input" id="signupEmail" type="email" placeholder="you@example.com" autocomplete="email"
+            required />
+          <span class="form-error" id="signupEmailErr"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="signupPassword">Password</label>
+          <input class="form-input" id="signupPassword" type="password" placeholder="Min. 8 characters"
+            autocomplete="new-password" required />
+          <span class="form-error" id="signupPassErr"></span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" id="signupSubmit">Create Account</button>
+      </form>
+
+      <div class="divider">or continue with</div>
+      <div class="social-btns">
+        <button class="social-btn" id="googleSigninBtn" onclick="socialAuth('google')">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#4285F4"
+              d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+            <path fill="#34A853"
+              d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+            <path fill="#FBBC05"
+              d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" />
+            <path fill="#EA4335"
+              d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" />
+          </svg>
+          Google
+        </button>
+        <button class="social-btn" id="githubSigninBtn" onclick="socialAuth('github')">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+          </svg>
+          GitHub
+        </button>
+      </div>
+
+      <!-- Close -->
+      <button
+        style="position:absolute;top:16px;right:16px;width:32px;height:32px;border-radius:8px;background:rgba(255,255,255,0.06);border:1px solid rgba(59,130,246,0.2);color:var(--text-muted);display:flex;align-items:center;justify-content:center;font-size:1.1rem;transition:var(--transition);"
+        onclick="closeModal()" aria-label="Close modal" id="closeModalBtn">✕</button>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>
